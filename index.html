@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Primary 1 English Review - Mr / Ali Atef</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#e6f2ff 0%,#f3ecff 100%);font-family:Arial,Helvetica,sans-serif;color:#000;font-weight:bold;font-size:26px;line-height:1.5}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+.badge{display:inline-block;border:3px solid #000;border-radius:14px;padding:8px 18px;font-size:26px}
+.b1{background:#bfe0ff}.b2{background:#ffc9e0}
+.top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.title{background:linear-gradient(90deg,#1f6fd1,#7a4fd6,#d6417f);color:#fff;border-radius:40px;text-align:center;font-size:44px;padding:18px;margin:10px 0;text-shadow:0 2px 4px rgba(0,0,0,.4)}
+.center{text-align:center}
+.name{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.name input{flex:1;min-width:240px;font-size:28px;font-weight:bold;padding:12px;border:3px solid #000;border-radius:12px;color:#000}
+.note{background:#d9ecff;border:3px solid #1f6fd1;border-radius:14px;padding:12px;font-size:24px}
+h2{color:#000;border:3px solid #000;margin:30px 0 12px;padding:12px 16px;font-size:30px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-radius:16px}
+h2 small{background:#fff;border:2px solid #000;border-radius:10px;padding:2px 12px;font-size:24px}
+.s1{background:#bfe0ff}.s2{background:#c4f0d8}.s3{background:#e2d4ff}.s4{background:#ffd2e4}
+.hdr{font-size:24px;color:#333;margin:0 0 6px}
+.c0{background:#e3f0ff!important;border-color:#1f6fd1!important}.c1{background:#e0f7ea!important;border-color:#1a9a5a!important}.c2{background:#efe6ff!important;border-color:#7a4fd6!important}.c3{background:#ffe3ee!important;border-color:#d6417f!important}.c4{background:#ffe9db!important;border-color:#e0661f!important}.c5{background:#dff6f6!important;border-color:#17a0a0!important}
+.ok-card{background:#d4f7dc!important;border-color:#0b7a28!important}.no-card{background:#ffe0e0!important;border-color:#c0001a!important}
+.q{background:#fff;border:4px solid #b8b8d8;border-radius:16px;padding:16px;margin:14px 0}
+.q p{margin:0 0 10px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{display:block;padding:14px;border:3px solid #444;border-radius:14px;background:#f4f7ff;cursor:pointer;font-size:26px;font-weight:bold;color:#000;text-align:left;font-family:inherit}
+.opt:hover:not(:disabled){background:#d9e8ff}
+.opt.right{background:#b6f0c4;border-color:#0b7a28}
+.opt.wrongc{background:#ffc4c4;border-color:#c0001a}
+.opt:disabled{cursor:default;opacity:1;color:#000}
+.passage{background:#fff;border:4px solid #b8b8d8;border-radius:16px;padding:16px;margin:14px 0;line-height:2.3}
+.wordbox{display:inline-block;border:3px solid #4a2fb0;background:#e6dcff;border-radius:12px;padding:8px 16px;margin:0 0 12px}
+.blank{width:210px;font-size:26px;font-weight:bold;padding:6px 10px;border:3px solid #4a2fb0;border-radius:10px;text-align:center;color:#000;font-family:inherit}
+.blank.ok{background:#b6f0c4;border-color:#0b7a28}.blank.no{background:#ffc4c4;border-color:#c0001a}
+.chk{font-size:24px;font-weight:bold;border:3px solid #0b5a8a;background:#1f8fd1;color:#fff;border-radius:10px;padding:4px 14px;cursor:pointer;font-family:inherit}
+.chk:disabled{background:#aaa;border-color:#777}
+.ans{color:#0b6a20}
+.fb{margin-top:8px;font-size:26px}
+.good{color:#0b7a28}.bad{color:#c0001a}
+.ok-card{border-color:#0b7a28!important;background:#eafaee!important}
+.no-card{border-color:#c0001a!important;background:#fff0f0!important}
+.tray{min-height:70px;border:3px dashed #7a4fd6;border-radius:14px;padding:8px;margin:8px 0;background:#f6f1ff}
+.chip{display:inline-block;font-size:26px;font-weight:bold;font-family:inherit;color:#000;background:#d9e8ff;border:3px solid #1f6fd1;border-radius:12px;padding:6px 14px;margin:4px;cursor:pointer}
+.chip.used{background:#ddd;border-color:#999;color:#999}
+.chip.put{background:#ffd2e4;border-color:#d6417f}
+.btn{font-family:inherit;font-size:28px;font-weight:bold;border:3px solid #173f87;border-radius:14px;padding:14px 28px;cursor:pointer;background:#2b6fe0;color:#fff}
+.btn.sm{font-size:24px;padding:8px 18px}
+.btn.gray{background:#666;border-color:#222}
+a.wa{display:block;text-align:center;background:#1a9a4a;color:#fff;font-size:28px;border-radius:14px;padding:16px;text-decoration:none;margin:12px 0;border:3px solid #0b5a28}
+#result{display:none;background:#fff;border:4px solid #000;border-radius:16px;padding:18px;margin:18px 0;text-align:center}
+#result .big{font-size:64px}
+.footer{margin:30px auto 10px;text-align:center;background:linear-gradient(90deg,#1f6fd1,#7a4fd6,#d6417f);color:#fff;border-radius:40px;font-size:34px;padding:14px;text-shadow:0 2px 4px rgba(0,0,0,.4)}
+.particle{position:fixed;pointer-events:none;z-index:9999;font-size:34px}
+#toast{position:fixed;left:50%;top:30%;transform:translate(-50%,-50%) scale(.6);z-index:10000;pointer-events:none;opacity:0;text-align:center;font-size:56px;padding:20px 40px;border-radius:30px;border:5px solid #000;color:#fff;max-width:92vw;text-shadow:0 2px 4px rgba(0,0,0,.5)}
+#toast.good{background:linear-gradient(135deg,#17a34a,#1f6fd1)}
+#toast.bad{background:linear-gradient(135deg,#d6213a,#7a2fb0)}
+@keyframes pop{0%{opacity:0;transform:translate(-50%,-50%) scale(.5)}20%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}80%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1)}}
+#toast.show{animation:pop 1.6s ease forwards}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
+.shake{animation:shake .3s ease 3}
+@media(max-width:700px){body{font-size:22px}.opts{grid-template-columns:1fr}.title{font-size:32px}.opt,.chip,.blank{font-size:22px}.blank{width:150px}#toast{font-size:38px}.badge{font-size:22px}h2{font-size:24px}}
+
+.pic{font-size:80px;text-align:center;margin:0 0 8px;line-height:1.1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:12px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}.opts .opt{flex:1 1 120px}
+.opt{text-align:center;font-size:30px}
+.chip{font-size:30px}
+@media(max-width:700px){.pic{font-size:64px}}
+</style></head><body><div class="wrap">
+<div class="title">⭐ Primary 1 English Review ⭐<br><span style="font-size:30px">Mr / Ali Atef</span></div>
+<div class="name"><label for="nm">My name:</label><input id="nm" placeholder="Write your name here"></div>
+<div class="note">Tap the right answer. 🎉 Green is correct, red is wrong. Units 1 to 6: school, garden, shapes and colors, family, my body, senses, farm, numbers, jungle, pets.</div>
+<div id="app"></div>
+<button class="btn" id="fin" style="width:100%;margin:20px 0">Finish and see my score 🏆</button>
+<div id="result"></div>
+<div class="name"><label for="nm2">My name:</label><input id="nm2" placeholder="Write your name here"></div>
+<div class="footer">Mr / Ali Atef</div>
+</div>
+<div id="toast"></div>
+<script>
+var PHONE="201557720775";
+var D={"s1": [{"e": "🐯", "a": "tiger", "o": ["table", "tiger", "tree"]}, {"e": "🌳", "a": "tree", "o": ["tomato", "tree", "tiger"]}, {"e": "🍅", "a": "tomato", "o": ["table", "teacher", "tomato"]}, {"e": "🎒", "a": "bag", "o": ["desk", "bag", "book"]}, {"e": "✏️", "a": "pencil", "o": ["chair", "pencil", "board"]}, {"e": "🪑", "a": "chair", "o": ["desk", "bag", "chair"]}, {"e": "☀️", "a": "sun", "o": ["sun", "spoon", "star"]}, {"e": "⭐", "a": "star", "o": ["sun", "snake", "star"]}, {"e": "🥄", "a": "spoon", "o": ["sun", "spider", "spoon"]}, {"e": "🐍", "a": "snake", "o": ["spider", "star", "snake"]}, {"e": "🍎", "a": "apple", "o": ["ant", "axe", "apple"]}, {"e": "🦋", "a": "butterfly", "o": ["butterfly", "bird", "flower"]}, {"e": "🌸", "a": "flower", "o": ["tree", "grass", "flower"]}, {"e": "🍕", "a": "pizza", "o": ["panda", "parrot", "pizza"]}, {"e": "🐼", "a": "panda", "o": ["panda", "pencil", "pizza"]}, {"e": "🦆", "a": "duck", "o": ["dog", "doll", "duck"]}, {"e": "🐴", "a": "horse", "o": ["horse", "hat", "house"]}, {"e": "🐶", "a": "dog", "o": ["duck", "dog", "drum"]}, {"e": "🐘", "a": "elephant", "o": ["egg", "eggplant", "elephant"]}, {"e": "🥕", "a": "carrot", "o": ["cat", "carrot", "cake"]}, {"e": "🐄", "a": "cow", "o": ["cat", "cow", "car"]}, {"e": "🐵", "a": "monkey", "o": ["mango", "monkey", "mouse"]}, {"e": "🦁", "a": "lion", "o": ["lamp", "lion", "leaf"]}, {"e": "🐢", "a": "turtle", "o": ["turtle", "tree", "tiger"]}, {"e": "🐟", "a": "fish", "o": ["fish", "fox", "fan"]}], "s2": [{"e": "🍅", "a": "t", "w": "tomato", "o": ["t", "l", "d"]}, {"e": "🐯", "a": "t", "w": "tiger", "o": ["p", "t", "h"]}, {"e": "🐍", "a": "s", "w": "snake", "o": ["s", "d", "a"]}, {"e": "🍎", "a": "a", "w": "apple", "o": ["l", "a", "c"]}, {"e": "🐼", "a": "p", "w": "panda", "o": ["f", "p", "s"]}, {"e": "🐴", "a": "h", "w": "horse", "o": ["h", "a", "c"]}, {"e": "🥚", "a": "e", "w": "egg", "o": ["b", "t", "e"]}, {"e": "🥕", "a": "c", "w": "carrot", "o": ["c", "e", "k"]}, {"e": "🐵", "a": "m", "w": "monkey", "o": ["d", "l", "m"]}, {"e": "🦁", "a": "l", "w": "lion", "o": ["p", "l", "m"]}, {"e": "🐟", "a": "f", "w": "fish", "o": ["f", "t", "p"]}, {"e": "🐶", "a": "d", "w": "dog", "o": ["d", "p", "c"]}], "s3": [{"t": "The sky is ___.", "a": "blue", "o": ["green", "blue"]}, {"t": "The grass is ___.", "a": "green", "o": ["green", "blue"]}, {"t": "The sun is ___.", "a": "yellow", "o": ["yellow", "green"]}, {"t": "This is a ___. 🔺 (it has 3 sides)", "a": "triangle", "o": ["circle", "triangle"]}, {"t": "I have 2 ___. 👀", "a": "eyes", "o": ["nose", "eyes"]}, {"t": "I can hear with my ___. 👂", "a": "ears", "o": ["ears", "eyes"]}, {"t": "I can taste with my ___. 👅", "a": "tongue", "o": ["hands", "tongue"]}, {"t": "I can smell with my ___. 👃", "a": "nose", "o": ["ears", "nose"]}, {"t": "The cow is ___. 🐄", "a": "big", "o": ["big", "small"]}, {"t": "The duck is ___. 🦆", "a": "small", "o": ["big", "small"]}, {"t": "This is my ___. 👨 (dad)", "a": "father", "o": ["mother", "father"]}, {"t": "I have 2 ___. 👧👧", "a": "sisters", "o": ["sisters", "brothers"]}, {"t": "The cat is ___ the chair. 🐱⬇🪑", "a": "under", "o": ["under", "on"]}, {"t": "The bird is ___ the cage. 🐦", "a": "in", "o": ["in", "on"]}], "s4": [{"a": "I have 1 brother.", "w": ["I", "have", "brother.", "1"]}, {"a": "The cow is big.", "w": ["big.", "is", "The", "cow"]}, {"a": "I can see a bird.", "w": ["a", "see", "I", "bird.", "can"]}, {"a": "The sun is yellow.", "w": ["is", "yellow.", "sun", "The"]}, {"a": "Where is the dog?", "w": ["dog?", "Where", "is", "the"]}, {"a": "This is my mother.", "w": ["This", "my", "mother.", "is"]}], "s5": [{"e": "🍎🍎🍎🍎", "a": "4", "o": ["3", "5", "4"]}, {"e": "⭐⭐⭐⭐⭐", "a": "5", "o": ["5", "6", "4"]}, {"e": "🐦🐦🐦🐦🐦🐦🐦", "a": "7", "o": ["7", "6", "8"]}, {"e": "🌸🌸🌸🌸🌸🌸🌸🌸🌸", "a": "9", "o": ["10", "8", "9"]}, {"e": "🐱🐱🐱🐱🐱🐱🐱🐱🐱🐱", "a": "10", "o": ["10", "9", "11"]}, {"e": "🦋🦋🦋🦋🦋🦋", "a": "6", "o": ["6", "5", "7"]}]};
+var TOTAL=63,SC=0,done={},WRONG=[],answered=0;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var nm=document.getElementById('nm'),nm2=document.getElementById('nm2');
+nm.oninput=function(){nm2.value=nm.value};nm2.oninput=function(){nm.value=nm2.value};
+var GOOD=["Great job! 🌟🎉","Well done! 🎈⭐","Super! 🥳","Excellent! 🏆","Yes! 🎊👏","Wow! 🌈"];
+var BAD=["Noooo! 😱","Noooo! 🙈","Try again next time! 🤪","Noooo! 🐸"];
+function toast(g){var t=document.getElementById('toast');t.className='';void t.offsetWidth;t.textContent=g?GOOD[Math.floor(Math.random()*GOOD.length)]:BAD[Math.floor(Math.random()*BAD.length)];t.className=(g?'good':'bad')+' show';
+ var em=g?["⭐","🎈","🎉","🌟","🎊","💖"]:["💥","😵","🙅","❌","🤡"];
+ for(var i=0;i<(g?18:8);i++){(function(){var p=document.createElement('div');p.className='particle';p.textContent=em[Math.floor(Math.random()*em.length)];p.style.left=Math.random()*90+'vw';p.style.top='100vh';p.style.transition='all '+(1+Math.random())+'s ease-out';document.body.appendChild(p);setTimeout(function(){p.style.top=(10+Math.random()*50)+'vh';p.style.opacity='0'},30);setTimeout(function(){p.remove()},2300)})()}}
+var secs=[["s1","1. Look and choose the word ✅",0],["s2","2. Choose the first letter 🔤",1],["s3","3. Choose the correct word to finish the sentence ✍️",2],["s4","4. Put the words in order 🧩",3],["s5","5. Count and choose the number 🔢",4]];
+var app=document.getElementById('app');
+secs.forEach(function(s){
+ var h=document.createElement('h2');h.className='s'+(s[2]+1);h.innerHTML='<span>'+s[1]+'</span><small>'+D[s[0]].length+' marks</small>';app.appendChild(h);
+ var g=document.createElement('div');g.className=s[0]=='s4'?'':'grid';app.appendChild(g);
+ D[s[0]].forEach(function(q,i){
+  var id=s[0]+'_'+i,c=document.createElement('div');c.className='q c'+((i+s[2])%6);c.id=id;
+  if(s[0]=='s4'){
+   c.innerHTML='<div class="tray" id="t_'+id+'"></div><div id="p_'+id+'"></div><button class="btn sm" id="b_'+id+'">Check ✔</button> <button class="btn sm gray" id="r_'+id+'">Reset</button><div class="fb" id="f_'+id+'"></div>';
+   g.appendChild(c);var tray=document.getElementById('t_'+id),pool=document.getElementById('p_'+id),sel=[];
+   function draw(){tray.innerHTML='';pool.innerHTML='';q.w.forEach(function(w,k){var b=document.createElement('button');b.className='chip'+(sel.indexOf(k)>=0?' used':'');b.textContent=w;b.onclick=function(){if(done[id])return;if(sel.indexOf(k)<0){sel.push(k);draw()}};pool.appendChild(b)});sel.forEach(function(k,j){var b=document.createElement('button');b.className='chip put';b.textContent=q.w[k];b.onclick=function(){if(done[id])return;sel.splice(j,1);draw()};tray.appendChild(b)})}
+   draw();
+   document.getElementById('r_'+id).onclick=function(){if(!done[id]){sel=[];draw()}};
+   document.getElementById('b_'+id).onclick=function(){if(done[id]||!sel.length)return;var ans=sel.map(function(k){return q.w[k]}).join(' ');done[id]=1;answered++;var ok=ans===q.a;
+    if(ok)SC++;else WRONG.push(q.a);c.classList.add(ok?'ok-card':'no-card');document.getElementById('f_'+id).innerHTML=ok?'<span class="good">Correct! 🎉</span>':'<span class="bad">Noooo! Right answer: '+esc(q.a)+'</span>';this.disabled=true;toast(ok);if(!ok)c.classList.add('shake')};
+   return}
+  var top=q.e?'<div class="pic">'+q.e+'</div>':'<p>'+esc(q.t)+'</p>';
+  if(s[0]=='s2')top+='<p class="center">'+q.w.replace(/^./,'_')+' (first letter?)</p>';
+  c.innerHTML=top+'<div class="opts"></div><div class="fb"></div>';g.appendChild(c);
+  var ob=c.querySelector('.opts');
+  q.o.forEach(function(o){var b=document.createElement('button');b.className='opt';b.textContent=o;b.onclick=function(){if(done[id])return;done[id]=1;answered++;var ok=o===q.a;
+    if(ok){SC++;b.classList.add('right');c.classList.add('ok-card');c.querySelector('.fb').innerHTML='<span class="good">Correct! 🎉</span>'}
+    else{WRONG.push((q.e||q.t)+' -> '+q.a);b.classList.add('wrongc');c.classList.add('no-card','shake');c.querySelector('.fb').innerHTML='<span class="bad">Noooo! Right answer: '+esc(q.a)+'</span>';
+     Array.prototype.forEach.call(ob.children,function(x){if(x.textContent===q.a)x.classList.add('right')})}
+    Array.prototype.forEach.call(ob.children,function(x){x.disabled=true});toast(ok)};ob.appendChild(b)});
+ })
+});
+document.getElementById('fin').onclick=function(){
+ var name=nm.value.trim();if(!name){alert('Please write your name first ✍️');nm.focus();window.scrollTo(0,0);return}
+ var pct=Math.round(SC*100/TOTAL),ch=pct>=90?'Excellent! 🏆':pct>=70?'Very good! 🌟':pct>=50?'Good, keep trying! 💪':'Let us study more! 📚';
+ var msg='Primary 1 English review - Name: '+name+' - Score: '+SC+' / '+TOTAL+' ('+pct+'%)';
+ var r=document.getElementById('result');r.style.display='block';
+ r.innerHTML='<div>'+esc(name)+'</div><div class="big">'+SC+' / '+TOTAL+'</div><div>'+ch+'</div>'+(answered<TOTAL?'<p>Not answered: '+(TOTAL-answered)+'</p>':'')+(WRONG.length?'<p style="text-align:left">Mistakes ('+WRONG.length+'): '+esc(WRONG.join(' | '))+'</p>':'<p>No mistakes! 🌟</p>')+'<a class="wa" href="https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">Send my result to Mr Ali on WhatsApp</a>';
+ r.scrollIntoView({behavior:'smooth'});if(SC>=TOTAL*0.7)toast(true)};
+</script></body></html>
